@@ -305,7 +305,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.13" }
+          queue: { type: rabbitmq, version: "3.12" }
           varnish: "7.7"
 
       - version: "2.4.6-p5"
@@ -315,7 +315,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.12" }
           varnish: "7.7"
 
       - version: "2.4.6-p4"
@@ -325,7 +325,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.6-p3"
@@ -335,7 +335,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.6-p2"
@@ -345,7 +345,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.6-p1"
@@ -355,7 +355,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.6"
@@ -365,7 +365,7 @@ products:
           db: { type: mariadb, version: "10.6" }
           search: { type: opensearch, version: "2.19.5" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       ######################
@@ -438,7 +438,7 @@ products:
           db: { type: mariadb, version: "10.5" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.13" }
+          queue: { type: rabbitmq, version: "3.12" }
           varnish: "7.7"
 
       - version: "2.4.5-p7"
@@ -448,7 +448,7 @@ products:
           db: { type: mariadb, version: "10.4" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "7.0.15" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.12" }
           varnish: "7.7"
 
       - version: "2.4.5-p6"
@@ -458,7 +458,7 @@ products:
           db: { type: mariadb, version: "10.4" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "6.2.22" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.5-p5"
@@ -468,7 +468,7 @@ products:
           db: { type: mariadb, version: "10.4" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "6.2.22" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.5-p4"
@@ -478,7 +478,7 @@ products:
           db: { type: mariadb, version: "10.4" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "6.2.22" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.5-p3"
@@ -488,7 +488,7 @@ products:
           db: { type: mariadb, version: "10.4" }
           search: { type: elasticsearch, version: "7.17.28" }
           cache: { type: redis, version: "6.2.22" }
-          queue: { type: rabbitmq, version: "3.9" }
+          queue: { type: rabbitmq, version: "3.11" }
           varnish: "7.7"
 
       - version: "2.4.5-p2"
