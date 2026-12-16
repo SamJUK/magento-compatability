@@ -277,8 +277,7 @@ It reads `matrix.yml`, `results/` and `workarounds.json` at build time.
 ## Releasing and deploying
 
 `./release.sh --publish` tags a release from the Conventional Commits since the last one.
-The tag builds the site image (`ghcr.io/samjuk/magento-compatability`) and deploys it to the Swarm as the `magentoworks` stack (`deploy/stack.yml`).
-To redeploy or roll back, run the Deploy workflow with an earlier image tag.
+The tag builds the site image (`ghcr.io/samjuk/magento-compatability`), which hk8s deploys.
 
 ## Licence
 
