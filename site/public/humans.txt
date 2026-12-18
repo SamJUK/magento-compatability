@@ -10,7 +10,7 @@ Pieter Hoste: the libxml2 2.12+ Elasticsearch XSD fix
 Lukasz Bajsarowicz: magento.watch, where every Magento release date on this site comes from
 
 /* SITE */
-Source: https://github.com/samjuk/magento-compatability
+Source: https://github.com/samjuk/magento.works
 Standards: HTML, CSS, JSON
 Components: Astro, Tailwind CSS, Go, Docker, Playwright
 Fonts: Bricolage Grotesque, IBM Plex Sans, IBM Plex Mono

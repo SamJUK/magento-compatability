@@ -26,7 +26,7 @@ jobs:
   plan:
     # A run from another branch would publish its images under these names.
     # Forks can't push to this registry.
-    if: github.ref == 'refs/heads/master' && github.repository == 'samjuk/magento-compatability'
+    if: github.ref == 'refs/heads/master' && github.repository == 'samjuk/magento.works'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

@@ -16,10 +16,10 @@ import (
 	"github.com/samjuk/magento-compatability/internal/release"
 )
 
-const Registry = "ghcr.io/samjuk/magento-compatability-"
+const Registry = "ghcr.io/samjuk/magento.works-"
 
 // Source is the repo the images are built from, for GHCR to link them.
-const Source = "https://github.com/samjuk/magento-compatability"
+const Source = "https://github.com/samjuk/magento.works"
 
 const ContextLabel = "m2test.context"
 

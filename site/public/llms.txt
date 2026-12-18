@@ -28,4 +28,4 @@ Not affiliated with Adobe or the Mage-OS Association.
 ## Optional
 
 - [All results](https://magento.works/api/v1/results.json): every result in one large file
-- [Source and harness](https://github.com/samjuk/magento-compatability): matrix.yml, the Docker harness and every result file
+- [Source and harness](https://github.com/samjuk/magento.works): matrix.yml, the Docker harness and every result file
