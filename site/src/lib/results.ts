@@ -326,7 +326,7 @@ export function datasetJsonLd(site: URL) {
     description:
       'Install and browser test results for every Magento Open Source and Mage-OS release against PHP, MySQL, MariaDB, Percona, Elasticsearch, OpenSearch, Redis, Valkey, RabbitMQ, ActiveMQ Artemis, Apache, Nginx and Varnish versions. Each result is one real install in Docker, with its run log.',
     url: site.href,
-    sameAs: 'https://github.com/SamJUK/magento-compatability',
+    sameAs: 'https://github.com/SamJUK/magento.works',
     creator: { '@type': 'Person', name: 'Sam James', url: 'https://www.samdjames.uk/' },
     license: 'https://opensource.org/license/osl-3-0',
     isAccessibleForFree: true,

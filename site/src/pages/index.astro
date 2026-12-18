@@ -7,7 +7,7 @@ import { getProductNames } from '@lib/matrix.js';
 import { formatDate, getCells, getDimensions, getReleases, PRODUCT_LABELS, STEP_LABELS } from '@lib/compat.js';
 import { neededWorkarounds } from '@lib/workarounds.js';
 
-const GITHUB_URL = 'https://github.com/samjuk/magento-compatability';
+const GITHUB_URL = 'https://github.com/samjuk/magento.works';
 const stats = getGlobalStats();
 const dims = getDimensions();
 const columns = dims.flatMap((d) => d.options.map((o) => ({ ...o, dimLabel: d.label })));
@@ -148,7 +148,7 @@ const how = [
       <a href={GITHUB_URL} class="rounded-2xl bg-panel text-panel-ink p-6 flex flex-col gap-3 no-underline">
         <span class="font-display font-bold text-xl">Open source</span>
         <span class="text-sm text-panel-muted leading-relaxed">The harness, matrix.yml and every result file are on GitHub. Spot a wrong result? Open an issue.</span>
-        <code class="mt-auto font-mono text-xs rounded-md bg-black/25 px-3 py-2 break-all">github.com/samjuk/magento-compatability</code>
+        <code class="mt-auto font-mono text-xs rounded-md bg-black/25 px-3 py-2 break-all">github.com/samjuk/magento.works</code>
       </a>
     </div>
   </section>

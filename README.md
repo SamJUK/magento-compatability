@@ -110,7 +110,7 @@ The queue checks every uploaded result against the combination it handed out and
 
 ### Harness images
 
-The images the stacks build from `docker/` (`m2test/php`, `m2test/webserver-*`, `m2test/varnish`, `m2test/playwright`) come from GHCR, for amd64 and arm64: `ghcr.io/samjuk/magento-compatability-<image>:<version>-<hash>`, where the hash covers the image's build context, Dockerfile, build args and base images.
+The images the stacks build from `docker/` (`m2test/php`, `m2test/webserver-*`, `m2test/varnish`, `m2test/playwright`) come from GHCR, for amd64 and arm64: `ghcr.io/samjuk/magento.works-<image>:<version>-<hash>`, where the hash covers the image's build context, Dockerfile, build args and base images.
 Those bases are pinned by digest in `docker/bases.lock.json`, and CI and `-build-images` both build on them through the same code, so a tag CI publishes names one image, since CI never overwrites one.
 A local `-build-images` copy shares that name, but the packages its Dockerfile installs without pinned versions can differ.
 A new version in `matrix.yml` needs its bases pinned: `cd app && go run ./cmd/builder images -lock -repo ..` adds what is missing, and deleting an entry first refreshes it.
@@ -277,7 +277,7 @@ It reads `matrix.yml`, `results/` and `workarounds.json` at build time.
 ## Releasing and deploying
 
 `./release.sh --publish` tags a release from the Conventional Commits since the last one.
-The tag builds the site image (`ghcr.io/samjuk/magento-compatability`), which hk8s deploys.
+The tag builds the site image (`ghcr.io/samjuk/magento.works`), which hk8s deploys.
 
 ## Licence
 
